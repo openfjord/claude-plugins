@@ -16,6 +16,6 @@ In Claude Code:
 
 ## Plugins
 
-None yet. The `of-lang` plugin, with skills that write models in the
-[OpenFjord modeling language](https://lang.openfjord.io/), comes with the
-next release of [`openfjord/of-lang`](https://github.com/openfjord/of-lang).
+| Plugin | Release | Holds |
+|---|---|---|
+| `of-lang` | [`openfjord/of-lang`](https://github.com/openfjord/of-lang) v0.5.0 | Skills that write models in the [OpenFjord modeling language](https://lang.openfjord.io/): `specs-to-model` turns specs into a model, and `code-to-model` turns an existing codebase into one |
