@@ -4,16 +4,5 @@
     "name": "OpenFjord"
   },
   "description": "Claude Code plugins for OpenFjord and the OpenFjord modeling language (of-lang).",
-  "plugins": [
-    {
-      "name": "of-lang",
-      "description": "Skills that write models in the OpenFjord modeling language (of-lang): from specs, and from existing code.",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/openfjord/of-lang.git",
-        "path": "plugin"
-      },
-      "homepage": "https://lang.openfjord.io/"
-    }
-  ]
+  "plugins": []
 }
