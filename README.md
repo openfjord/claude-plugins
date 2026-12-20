@@ -18,4 +18,4 @@ In Claude Code:
 
 | Plugin | Release | Holds |
 |---|---|---|
-| `of-lang` | [`openfjord/of-lang`](https://github.com/openfjord/of-lang) v0.5.0 | Skills that write models in the [OpenFjord modeling language](https://lang.openfjord.io/): `specs-to-model` turns specs into a model, and `code-to-model` turns an existing codebase into one |
+| `of-lang` | [`openfjord/of-lang`](https://github.com/openfjord/of-lang) v0.6.0 | Skills that write models in the [OpenFjord modeling language](https://lang.openfjord.io/): `specs-to-model` turns specs into a model, `code-to-model` turns an existing codebase into one, and `write-of-lang` writes of-lang in the syntax that the installed tool serves |

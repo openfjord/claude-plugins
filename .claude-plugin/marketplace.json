@@ -7,12 +7,12 @@
   "plugins": [
     {
       "name": "of-lang",
-      "description": "Skills that write models in the OpenFjord modeling language (of-lang): specs-to-model turns specs into a model, and code-to-model turns an existing codebase into a model.",
+      "description": "Skills that write models in the OpenFjord modeling language (of-lang): specs-to-model turns specs into a model, code-to-model turns an existing codebase into a model, and write-of-lang writes of-lang in the syntax that the installed tool serves.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/openfjord/of-lang.git",
         "path": "plugin",
-        "ref": "v0.5.0"
+        "ref": "v0.6.0"
       }
     }
   ]
